@@ -1,0 +1,48 @@
+:root {
+    --colordefondo: rgb(230, 184, 211);
+    --color1: rgb(0, 0, 0);
+    --color2: white;
+    --colortexto: rgb(237, 219, 212);
+    
+}
+
+body {
+    background-color: var(--colordefondo);
+    font-family: 'Courier New', Courier, monospace;
+    align-items: center;
+}
+
+#container {
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    background-color: rgb(143, 2, 84);
+    border: 2px solid rgb(220, 183, 183);
+    box-shadow: 5px 5px 5px rgb(241, 181, 181);
+}
+
+.cuadro {
+    width: 100px;
+    align-items: center;
+    height: 100px;
+    justify-content: center;
+    background-color: rgb(237, 219, 212);
+    border: 2px solid rgb(220, 183, 183);
+    box-shadow: 5px 5px 5px rgb(241, 181, 181);
+    margin: 10px;
+    display: flex;
+    border-radius: 50%;
+    font-size: 24px;
+}
+
+.cuadro:hover {
+    transform: scale(1.1);
+    background-color: rgb(213, 117, 117);
+    box-shadow: 5px 5px 15px rgb(241, 181, 181);
+}
+.morado {
+    background-color: rgb(161, 112, 161);
+    color: white;
+}
